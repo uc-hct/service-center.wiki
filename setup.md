@@ -85,10 +85,8 @@ the steps to build service center. The script is tested for Linux.
 
 ```shell
 
-#ETCD Configurations
 ETCD_VER="v3.2.9"
 
-# Goloang Configuration
 GO_VERSION="1.9.1"
 ```
 
@@ -120,7 +118,7 @@ source /etc/profile.d/golang.sh
 
 ```shell
 go version
-# go version go1.9.1 linux/amd64
+
 echo $GOTPATH
-# $workdir/resources/go/work
+
 ```

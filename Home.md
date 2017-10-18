@@ -1,13 +1,12 @@
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
-<!-- MDTOC maxdepth:6 firsth1:1 numbering:0 flatten:0 bullets:1 updateOnSave:1 -->
+- [I. Documents and Guidlines](#i-documents-and-guidlines)
+	- [I.1. CSE](#i1-cse)
+	- [I.2. PactBroker](#i2-pactbroker)
+- [II. Planning](#ii-planning)
+- [III. Set-up](#iii-set-up)
 
-- [I. Documents and Guidlines](#I-Documents-and-Guidlines)   
-   - [I.1. CSE](#I1-CSE)   
-   - [I.2. PactBroker](#I2-PactBroker)   
-- [II. Planning](#II-Planning)   
-- [III. Set-up](#III-Set-up)   
-
-<!-- /MDTOC -->
+<!-- /TOC -->
 
 # I. Documents and Guidlines
 

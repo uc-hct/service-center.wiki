@@ -1,5 +1,5 @@
 
-[[_TOC_]]
+
 
 There are main differences between PACT and SC dependencies. PACT is based on consumer
 driven contracts specifying only version and tags on consumer side. The consumer team is

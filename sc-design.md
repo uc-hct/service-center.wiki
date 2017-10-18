@@ -1,5 +1,13 @@
+<!-- MDTOC maxdepth:6 firsth1:1 numbering:0 flatten:0 bullets:1 updateOnSave:1 -->
 
-[[_TOC_]]
+- [Workflows](#Workflows)   
+   - [Startup](#Startup)   
+   - [Consumer-Provider Communications](#Consumer-Provider-Communications)   
+- [Running microservice](#Running-microservice)   
+- [Resources](#Resources)   
+
+<!-- /MDTOC -->
+
 
 Service-Center(SC) is a service registry that allows services to register their instance information and to discover providers of a given service.
 SC uses `etcd` to store all the information of u-service and its instances. Below is the diagram stating the working principles and flow of SC.

@@ -1,5 +1,15 @@
-[[_TOC_]]
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
+- [1. Participants](#1-participants)
+	- [resources](#resources)
+- [2. Tags](#2-tags)
+	- [resources](#resources)
+- [3. Publishing and Retrieving Pacts](#3-publishing-and-retrieving-pacts)
+	- [Publishing](#publishing)
+	- [Retrieving](#retrieving)
+	- [resources](#resources)
+
+<!-- /TOC -->
 "Pact" is an implementation of "consumer driven contract" testing that allows mocking of
 responses in the consumer codebase, and verification of the interactions in the provider
 codebase.

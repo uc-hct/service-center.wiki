@@ -1,4 +1,14 @@
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
+- [Schema Dump](#schema-dump)
+	- [Tables](#tables)
+	- [Views](#views)
+	- [Indexes](#indexes)
+	- [Query Insertions](#query-insertions)
+- [Resources](#resources)
+	- [Schema Visualizer](#schema-visualizer)
+
+<!-- /TOC -->
 [[_TOC_]]
 
 The DB schema can be visualized by downloading the generated html files from opening [schema-visualizer file](resources/pactbroker/schema-viz.zip).

@@ -1,4 +1,16 @@
-[[_TOC_]]
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [Resources](#resources)
+- [Functionalities](#functionalities)
+	- [Publishing](#publishing)
+	- [Retrieving](#retrieving)
+	- [Required Data Structure](#required-data-structure)
+	- [Unsupported features](#unsupported-features)
+- [Implementation sequence](#implementation-sequence)
+	- [Publication Request](#publication-request)
+	- [Retrieving Request](#retrieving-request)
+
+<!-- /TOC -->
 
 # Resources
 

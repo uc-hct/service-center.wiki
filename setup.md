@@ -1,5 +1,4 @@
 
-[[_TOC_]]
 
 # 1. Code Repositories
 
